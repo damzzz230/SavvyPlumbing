@@ -1,0 +1,13 @@
+# Dev server (local only)
+serve.mjs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Claude
+.claude/
